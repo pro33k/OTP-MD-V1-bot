@@ -1,0 +1,1 @@
+module.exports={name:'afkoff',aliases:[],category:'utility',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){const{removeAfk}=require("../../../lib/afk");removeAfk(msg.key.participant||msg.key.remoteJid);await sock.sendMessage(msg.key.remoteJid,{text:"👋 AFK disabled."},{quoted:msg});}};

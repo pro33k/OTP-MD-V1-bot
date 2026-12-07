@@ -1,0 +1,1 @@
+module.exports={name:'uuid',aliases:[],category:'utility',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🆔 ${require("crypto").randomUUID()}`},{quoted:msg});}};

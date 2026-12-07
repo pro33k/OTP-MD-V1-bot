@@ -1,0 +1,1 @@
+module.exports={name:'time',aliases:[],category:'utility',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🕒 ${new Date().toString()}`},{quoted:msg});}};

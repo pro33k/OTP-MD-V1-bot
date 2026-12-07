@@ -1,0 +1,1 @@
+module.exports={name:'afk',aliases:[],category:'utility',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){const{setAfk}=require("../../../lib/afk");setAfk(msg.key.participant||msg.key.remoteJid,text||"No reason given");await sock.sendMessage(msg.key.remoteJid,{text:`💤 AFK enabled\nReason: ${text||"No reason given"}`},{quoted:msg});}};
