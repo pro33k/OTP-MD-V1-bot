@@ -1,0 +1,1 @@
+module.exports={name:'mode',aliases:[],category:'owner',ownerOnly:true,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`⚙️ Public mode is ${config.features.publicMode?"ON":"OFF"}. Persistent mode is controlled by .env.`},{quoted:msg});}};

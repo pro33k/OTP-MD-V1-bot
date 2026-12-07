@@ -1,0 +1,1 @@
+module.exports={name:'reload',aliases:[],category:'owner',ownerOnly:true,async execute({sock,msg,args,text,loader,config,db}){loader.load();await sock.sendMessage(msg.key.remoteJid,{text:`♻️ Reloaded. Commands: ${loader.commands.size}`},{quoted:msg});}};
