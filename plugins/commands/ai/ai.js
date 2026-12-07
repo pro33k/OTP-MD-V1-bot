@@ -1,0 +1,1 @@
+module.exports={name:'ai',aliases:[],category:'ai',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🤖 AI provider not configured yet.\nPrompt: ${text||"Hello"}`},{quoted:msg});}};
