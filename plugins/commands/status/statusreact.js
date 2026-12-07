@@ -1,0 +1,1 @@
+module.exports={name:'statusreact',aliases:[],category:'status',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🔥 Status reaction: ${config.features.autoStatusReact?"ON":"OFF"}\nSet AUTO_STATUS_REACT in .env.`},{quoted:msg});}};

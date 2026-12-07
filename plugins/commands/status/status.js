@@ -1,0 +1,1 @@
+module.exports={name:'status',aliases:[],category:'status',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🟢 Online: ${config.features.alwaysOnline}\n👁️ View: ${config.features.autoStatusView}\n❤️ Like: ${config.features.autoStatusLike}\n🔥 React: ${config.features.autoStatusReact}`},{quoted:msg});}};
