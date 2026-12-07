@@ -1,0 +1,1 @@
+module.exports={name:'dice',aliases:[],category:'fun',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🎲 ${1+Math.floor(Math.random()*6)}`},{quoted:msg});}};

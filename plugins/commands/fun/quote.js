@@ -1,0 +1,1 @@
+module.exports={name:'quote',aliases:[],category:'fun',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`✨ “${text||"Build it clean. Build it strong."}”`},{quoted:msg});}};

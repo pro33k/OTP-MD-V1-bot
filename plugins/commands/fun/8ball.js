@@ -1,0 +1,1 @@
+module.exports={name:'8ball',aliases:['8'],category:'fun',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){const a=["Yes ✨","No ❌","Maybe 🤔","Definitely 🔥","Ask again later ⏳"];await sock.sendMessage(msg.key.remoteJid,{text:`🎱 ${a[Math.floor(Math.random()*a.length)]}`},{quoted:msg});}};

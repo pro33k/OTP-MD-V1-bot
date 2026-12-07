@@ -1,0 +1,1 @@
+module.exports={name:'flip',aliases:[],category:'fun',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🪙 ${Math.random()<.5?"HEADS":"TAILS"}`},{quoted:msg});}};
