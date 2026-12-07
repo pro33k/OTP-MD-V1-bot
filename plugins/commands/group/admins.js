@@ -1,0 +1,1 @@
+module.exports={name:'admins',aliases:[],category:'group',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){const m=await sock.groupMetadata(msg.key.remoteJid),mentions=m.participants.filter(p=>p.admin).map(p=>p.id);await sock.sendMessage(msg.key.remoteJid,{text:"👑 ADMINS\n"+mentions.map(x=>"@"+x.split("@")[0]).join("\n"),mentions},{quoted:msg});}};
