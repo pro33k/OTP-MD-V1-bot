@@ -1,0 +1,1 @@
+module.exports={name:'ping',aliases:['p'],category:'general',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){const t=Date.now();await sock.sendMessage(msg.key.remoteJid,{text:`🏓 Pong: ${Date.now()-t}ms`},{quoted:msg});}};

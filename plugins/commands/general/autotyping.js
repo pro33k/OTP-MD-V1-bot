@@ -1,0 +1,1 @@
+module.exports={name:'autotyping',aliases:[],category:'general',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`⌨️ Auto-typing: ${config.features.autoTyping?"ON 🟢":"OFF 🔴"}\nChange AUTO_TYPING in .env and restart.`},{quoted:msg});}};

@@ -1,0 +1,1 @@
+module.exports={name:'runtime',aliases:['uptime'],category:'general',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){const{formatUptime}=require("../../../lib/functions");await sock.sendMessage(msg.key.remoteJid,{text:`⏱️ ${formatUptime(process.uptime())}`},{quoted:msg});}};

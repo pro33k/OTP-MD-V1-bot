@@ -1,0 +1,1 @@
+module.exports={name:'owner',aliases:[],category:'general',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){const j=`${config.ownerNumber}@s.whatsapp.net`;await sock.sendMessage(msg.key.remoteJid,{text:`👑 Owner: @${config.ownerNumber}`,mentions:[j]},{quoted:msg});}};

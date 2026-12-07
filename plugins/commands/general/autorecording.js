@@ -1,0 +1,1 @@
+module.exports={name:'autorecording',aliases:[],category:'general',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🎙️ Auto-recording: ${config.features.autoRecording?"ON 🟢":"OFF 🔴"}\nChange AUTO_RECORDING in .env and restart.`},{quoted:msg});}};

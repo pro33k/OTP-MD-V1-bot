@@ -1,0 +1,1 @@
+module.exports={name:'autoread',aliases:[],category:'general',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`👁️ Auto-read: ${config.features.autoRead?"ON 🟢":"OFF 🔴"}\nChange AUTO_READ in .env and restart.`},{quoted:msg});}};

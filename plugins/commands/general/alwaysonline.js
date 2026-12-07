@@ -1,0 +1,1 @@
+module.exports={name:'alwaysonline',aliases:[],category:'general',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🟢 Always online: ${config.features.alwaysOnline?"ON":"OFF"}\nChange ALWAYS_ONLINE in .env and restart.`},{quoted:msg});}};

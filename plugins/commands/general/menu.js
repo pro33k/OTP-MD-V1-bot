@@ -1,0 +1,1 @@
+const config=require("../../../config"),{buildMenu}=require("../../../lib/menu");module.exports={name:"menu",aliases:["help","commands"],category:"general",async execute({sock,msg}){const c=buildMenu();try{await sock.sendMessage(msg.key.remoteJid,{image:{url:config.menuImage},caption:c},{quoted:msg})}catch{await sock.sendMessage(msg.key.remoteJid,{text:c},{quoted:msg})}}};
