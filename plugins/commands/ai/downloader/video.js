@@ -1,1 +1,0 @@
-module.exports={name:'video',aliases:[],category:'downloader',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🎬 Video endpoint ready.\n${text||"No URL"}`},{quoted:msg});}};
