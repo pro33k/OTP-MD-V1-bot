@@ -1,0 +1,1 @@
+module.exports={name:'download',aliases:['dl'],category:'downloader',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`📥 Download endpoint ready.\n${text||"No URL"}`},{quoted:msg});}};

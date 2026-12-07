@@ -1,0 +1,1 @@
+module.exports={name:'song',aliases:[],category:'downloader',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:`🎵 Song endpoint ready.\n${text||"No query"}`},{quoted:msg});}};
