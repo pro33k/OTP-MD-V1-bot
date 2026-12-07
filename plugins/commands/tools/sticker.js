@@ -1,0 +1,1 @@
+module.exports={name:'sticker',aliases:['s'],category:'tools',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:"🎨 Sticker command endpoint ready. Add ffmpeg/media provider on the host."},{quoted:msg});}};

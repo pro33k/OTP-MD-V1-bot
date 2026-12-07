@@ -1,0 +1,1 @@
+module.exports={name:'translate',aliases:[],category:'tools',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:"🌐 Translation provider is not configured. Add your API in .env."},{quoted:msg});}};

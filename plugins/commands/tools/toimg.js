@@ -1,0 +1,1 @@
+module.exports={name:'toimg',aliases:[],category:'tools',ownerOnly:false,async execute({sock,msg,args,text,loader,config,db}){await sock.sendMessage(msg.key.remoteJid,{text:"🖼️ Reply to a sticker. Media conversion layer is ready for ffmpeg/provider integration."},{quoted:msg});}};
